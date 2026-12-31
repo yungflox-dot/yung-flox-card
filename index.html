@@ -14,7 +14,7 @@
     *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#1b2a1d 0%,#0b100c 42%,var(--bg) 76%);color:#f4f7f3;font-family:'DM Sans',sans-serif;display:grid;place-items:center;padding:28px 18px}
     .card{width:min(100%,440px);position:relative;overflow:hidden;border:1px solid #29362c;border-radius:28px;background:linear-gradient(160deg,rgba(20,29,22,.97),rgba(9,13,10,.98));padding:34px 26px 25px;box-shadow:0 28px 90px #0009}
     .glow{position:absolute;width:220px;height:220px;right:-110px;top:-115px;background:#9cff5730;filter:blur(55px);pointer-events:none}
-    .mark{width:76px;height:76px;margin:0 auto 19px;border:1px solid #8edb5c88;border-radius:23px;display:grid;place-items:center;background:linear-gradient(145deg,#1d2b1e,#0b100c);font:700 27px 'Space Grotesk';letter-spacing:-3px;color:var(--green);box-shadow:0 0 35px #9cff571c}
+    .mark{width:min(100%,250px);height:auto;margin:0 auto 18px;display:block;object-fit:contain;filter:drop-shadow(0 8px 22px #0008)}
     h1{font:700 34px 'Space Grotesk';letter-spacing:-1.6px;text-align:center;margin:0}.sub{text-align:center;color:var(--green);font-size:11px;font-weight:700;letter-spacing:4px;margin:7px 0 14px}
     .bio{text-align:center;color:var(--muted);font-size:14px;line-height:1.7;margin:0 auto 25px;max-width:310px}
     .links{display:grid;gap:11px}.link{min-height:58px;display:flex;align-items:center;gap:13px;padding:0 17px;border:1px solid var(--line);border-radius:15px;background:#111914;color:#f5f7f4;text-decoration:none;font-weight:600;font-size:14px;transition:.2s}
@@ -33,22 +33,18 @@
 <body>
   <main class="card">
     <div class="glow"></div>
-    <div class="mark" aria-label="YF">YF.</div>
+    <img class="mark" src="assets/yungflox-logo.png" alt="YungFlox The Prod">
     <h1>YungFlox</h1>
     <div class="sub">THE PROD</div>
     <p class="bio">Productor musical · Beats · Grabación y producción<br>Sonido propio. Identidad propia.</p>
     <nav class="links" aria-label="Enlaces principales">
       <a class="link" href="https://yungflox-dot.github.io/-yung-flox-web/" target="_blank" rel="noopener">
         <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12.2a3.5 3.5 0 1 1-2-3.16V6.2l10-2.5v11.5a3.5 3.5 0 1 1-2-3.16V1L12 3Z"/></svg></span>
-        Tienda de Beats <span class="arrow">↗</span>
+        Catálogo de Beats <span class="arrow">↗</span>
       </a>
       <a class="link" href="https://youtube.com/@yf.theprod" target="_blank" rel="noopener">
         <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></span>
         YouTube · yf.theprod <span class="arrow">↗</span>
-      </a>
-      <a class="link" href="https://youtube.com/@yungflox" target="_blank" rel="noopener">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></span>
-        YouTube · YungFlox <span class="arrow">↗</span>
       </a>
       <a class="link" href="https://instagram.com/yf.theprod" target="_blank" rel="noopener">
         <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg></span>
